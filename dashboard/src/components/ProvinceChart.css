@@ -1,0 +1,30 @@
+.prov-chart { display: flex; flex-direction: column; gap: 9px; }
+.prov-row {
+  display: flex; align-items: center; gap: 10px;
+  position: relative; cursor: pointer;
+  animation: fadeUp 0.4s ease both;
+  padding: 4px 6px; border-radius: 6px;
+  transition: background 0.15s;
+}
+.prov-row:hover { background: rgba(255,255,255,0.04); }
+.prov-row-hovered { background: rgba(79,156,249,0.06); }
+.prov-code { font-family: 'DM Mono', monospace; font-size: 12px; color: #9ca3af; width: 28px; flex-shrink: 0; }
+.prov-track { flex: 1; height: 8px; background: rgba(255,255,255,0.06); border-radius: 4px; overflow: hidden; }
+.prov-fill {
+  height: 100%; border-radius: 4px;
+  background: linear-gradient(90deg, #4f9cf9, #7bb8fb);
+  animation: growBar 0.7s ease both;
+}
+@keyframes growBar { from { width: 0 !important; } }
+.prov-val { font-family: 'DM Mono', monospace; font-size: 12px; color: #9ca3af; width: 38px; text-align: right; flex-shrink: 0; }
+.prov-tooltip {
+  position: absolute; right: 50px; top: -10px;
+  background: #1a1e29; border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 8px; padding: 8px 12px;
+  display: flex; flex-direction: column; gap: 3px;
+  font-size: 12px; color: #e8eaf0; z-index: 10;
+  white-space: nowrap; pointer-events: none;
+  animation: fadeIn 0.15s ease;
+}
+.prov-tooltip strong { color: #fff; font-size: 13px; }
+@keyframes fadeIn { from { opacity: 0; transform: scale(0.97); } }

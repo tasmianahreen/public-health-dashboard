@@ -1,0 +1,9 @@
+.scatter-wrap { position: relative; }
+.scatter-svg { display: block; }
+.scatter-r {
+  position: absolute; top: 8px; right: 8px;
+  font-family: 'DM Mono', monospace; font-size: 12px;
+  color: #6b7280; background: rgba(19,22,30,0.8);
+  padding: 3px 8px; border-radius: 6px;
+  border: 1px solid rgba(255,255,255,0.07);
+}

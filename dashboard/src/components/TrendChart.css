@@ -1,0 +1,5 @@
+.trend-wrap { position: relative; }
+.trend-svg { display: block; }
+.trend-legend { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
+.legend-item { display: flex; align-items: center; gap: 5px; font-size: 11px; color: #9ca3af; font-family: 'DM Mono', monospace; }
+.legend-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }

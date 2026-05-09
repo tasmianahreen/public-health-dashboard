@@ -1,0 +1,421 @@
+{
+  "summary": {
+    "correlations": {
+      "diabetes_vs_income": -0.905,
+      "hypertension_vs_income": -0.917
+    },
+    "national_averages": {
+      "diabetes_pct": 11.69,
+      "hypertension_pct": 27.9,
+      "obesity_pct": 28.03,
+      "median_income": 82058.42
+    },
+    "highest_diabetes_province": "NL",
+    "lowest_diabetes_province": "AB",
+    "data_year": 2022
+  },
+  "provinces": [
+    {
+      "province": "AB",
+      "province_name": "Alberta",
+      "year": 2022,
+      "diabetes_pct": 8.46,
+      "hypertension_pct": 23.32,
+      "obesity_pct": 25.7,
+      "median_income": 107522.5,
+      "total_sample": 6624
+    },
+    {
+      "province": "BC",
+      "province_name": "British Columbia",
+      "year": 2022,
+      "diabetes_pct": 8.97,
+      "hypertension_pct": 24.18,
+      "obesity_pct": 22.37,
+      "median_income": 101025.75,
+      "total_sample": 9558
+    },
+    {
+      "province": "MB",
+      "province_name": "Manitoba",
+      "year": 2022,
+      "diabetes_pct": 11.07,
+      "hypertension_pct": 26.93,
+      "obesity_pct": 28.12,
+      "median_income": 80814.5,
+      "total_sample": 5987
+    },
+    {
+      "province": "NB",
+      "province_name": "New Brunswick",
+      "year": 2022,
+      "diabetes_pct": 12.97,
+      "hypertension_pct": 29.76,
+      "obesity_pct": 29.83,
+      "median_income": 71582.75,
+      "total_sample": 7725
+    },
+    {
+      "province": "NL",
+      "province_name": "Newfoundland and Labrador",
+      "year": 2022,
+      "diabetes_pct": 15.19,
+      "hypertension_pct": 32.25,
+      "obesity_pct": 33.22,
+      "median_income": 64526.25,
+      "total_sample": 6339
+    },
+    {
+      "province": "NS",
+      "province_name": "Nova Scotia",
+      "year": 2022,
+      "diabetes_pct": 13.34,
+      "hypertension_pct": 30.79,
+      "obesity_pct": 30.44,
+      "median_income": 69532.0,
+      "total_sample": 9050
+    },
+    {
+      "province": "ON",
+      "province_name": "Ontario",
+      "year": 2022,
+      "diabetes_pct": 11.83,
+      "hypertension_pct": 27.92,
+      "obesity_pct": 26.48,
+      "median_income": 93827.0,
+      "total_sample": 6645
+    },
+    {
+      "province": "PE",
+      "province_name": "Prince Edward Island",
+      "year": 2022,
+      "diabetes_pct": 13.8,
+      "hypertension_pct": 30.98,
+      "obesity_pct": 30.98,
+      "median_income": 66435.25,
+      "total_sample": 7839
+    },
+    {
+      "province": "QC",
+      "province_name": "Quebec",
+      "year": 2022,
+      "diabetes_pct": 10.44,
+      "hypertension_pct": 26.2,
+      "obesity_pct": 25.34,
+      "median_income": 79707.5,
+      "total_sample": 9036
+    },
+    {
+      "province": "SK",
+      "province_name": "Saskatchewan",
+      "year": 2022,
+      "diabetes_pct": 10.88,
+      "hypertension_pct": 26.66,
+      "obesity_pct": 27.79,
+      "median_income": 85610.75,
+      "total_sample": 7601
+    }
+  ],
+  "trend": [
+    {
+      "province": "AB",
+      "province_name": "Alberta",
+      "year": 2018,
+      "diabetes_pct": 7.67,
+      "hypertension_pct": 23.26,
+      "obesity_pct": 25.71,
+      "median_income": 98314.0,
+      "total_sample": 10300
+    },
+    {
+      "province": "AB",
+      "province_name": "Alberta",
+      "year": 2020,
+      "diabetes_pct": 8.04,
+      "hypertension_pct": 23.2,
+      "obesity_pct": 26.01,
+      "median_income": 103006.25,
+      "total_sample": 9972
+    },
+    {
+      "province": "AB",
+      "province_name": "Alberta",
+      "year": 2022,
+      "diabetes_pct": 8.46,
+      "hypertension_pct": 23.32,
+      "obesity_pct": 25.7,
+      "median_income": 107522.5,
+      "total_sample": 6624
+    },
+    {
+      "province": "BC",
+      "province_name": "British Columbia",
+      "year": 2018,
+      "diabetes_pct": 8.37,
+      "hypertension_pct": 23.46,
+      "obesity_pct": 22.41,
+      "median_income": 92705.0,
+      "total_sample": 12644
+    },
+    {
+      "province": "BC",
+      "province_name": "British Columbia",
+      "year": 2020,
+      "diabetes_pct": 8.73,
+      "hypertension_pct": 23.81,
+      "obesity_pct": 22.45,
+      "median_income": 97153.0,
+      "total_sample": 9085
+    },
+    {
+      "province": "BC",
+      "province_name": "British Columbia",
+      "year": 2022,
+      "diabetes_pct": 8.97,
+      "hypertension_pct": 24.18,
+      "obesity_pct": 22.37,
+      "median_income": 101025.75,
+      "total_sample": 9558
+    },
+    {
+      "province": "MB",
+      "province_name": "Manitoba",
+      "year": 2018,
+      "diabetes_pct": 10.8,
+      "hypertension_pct": 26.51,
+      "obesity_pct": 28.22,
+      "median_income": 74393.25,
+      "total_sample": 7807
+    },
+    {
+      "province": "MB",
+      "province_name": "Manitoba",
+      "year": 2020,
+      "diabetes_pct": 10.96,
+      "hypertension_pct": 26.76,
+      "obesity_pct": 28.05,
+      "median_income": 77153.5,
+      "total_sample": 9757
+    },
+    {
+      "province": "MB",
+      "province_name": "Manitoba",
+      "year": 2022,
+      "diabetes_pct": 11.07,
+      "hypertension_pct": 26.93,
+      "obesity_pct": 28.12,
+      "median_income": 80814.5,
+      "total_sample": 5987
+    },
+    {
+      "province": "NB",
+      "province_name": "New Brunswick",
+      "year": 2018,
+      "diabetes_pct": 12.74,
+      "hypertension_pct": 29.29,
+      "obesity_pct": 30.18,
+      "median_income": 61926.75,
+      "total_sample": 8260
+    },
+    {
+      "province": "NB",
+      "province_name": "New Brunswick",
+      "year": 2020,
+      "diabetes_pct": 12.78,
+      "hypertension_pct": 29.85,
+      "obesity_pct": 30.26,
+      "median_income": 66007.75,
+      "total_sample": 6609
+    },
+    {
+      "province": "NB",
+      "province_name": "New Brunswick",
+      "year": 2022,
+      "diabetes_pct": 12.97,
+      "hypertension_pct": 29.76,
+      "obesity_pct": 29.83,
+      "median_income": 71582.75,
+      "total_sample": 7725
+    },
+    {
+      "province": "NL",
+      "province_name": "Newfoundland and Labrador",
+      "year": 2018,
+      "diabetes_pct": 14.24,
+      "hypertension_pct": 31.64,
+      "obesity_pct": 32.97,
+      "median_income": 58167.0,
+      "total_sample": 6402
+    },
+    {
+      "province": "NL",
+      "province_name": "Newfoundland and Labrador",
+      "year": 2020,
+      "diabetes_pct": 14.42,
+      "hypertension_pct": 32.05,
+      "obesity_pct": 32.9,
+      "median_income": 61031.75,
+      "total_sample": 10258
+    },
+    {
+      "province": "NL",
+      "province_name": "Newfoundland and Labrador",
+      "year": 2022,
+      "diabetes_pct": 15.19,
+      "hypertension_pct": 32.25,
+      "obesity_pct": 33.22,
+      "median_income": 64526.25,
+      "total_sample": 6339
+    },
+    {
+      "province": "NS",
+      "province_name": "Nova Scotia",
+      "year": 2018,
+      "diabetes_pct": 12.69,
+      "hypertension_pct": 30.19,
+      "obesity_pct": 30.58,
+      "median_income": 63727.75,
+      "total_sample": 5450
+    },
+    {
+      "province": "NS",
+      "province_name": "Nova Scotia",
+      "year": 2020,
+      "diabetes_pct": 13.25,
+      "hypertension_pct": 30.36,
+      "obesity_pct": 30.52,
+      "median_income": 65924.0,
+      "total_sample": 8523
+    },
+    {
+      "province": "NS",
+      "province_name": "Nova Scotia",
+      "year": 2022,
+      "diabetes_pct": 13.34,
+      "hypertension_pct": 30.79,
+      "obesity_pct": 30.44,
+      "median_income": 69532.0,
+      "total_sample": 9050
+    },
+    {
+      "province": "ON",
+      "province_name": "Ontario",
+      "year": 2018,
+      "diabetes_pct": 11.28,
+      "hypertension_pct": 27.23,
+      "obesity_pct": 26.56,
+      "median_income": 84992.75,
+      "total_sample": 8432
+    },
+    {
+      "province": "ON",
+      "province_name": "Ontario",
+      "year": 2020,
+      "diabetes_pct": 11.56,
+      "hypertension_pct": 27.23,
+      "obesity_pct": 26.58,
+      "median_income": 89425.0,
+      "total_sample": 9215
+    },
+    {
+      "province": "ON",
+      "province_name": "Ontario",
+      "year": 2022,
+      "diabetes_pct": 11.83,
+      "hypertension_pct": 27.92,
+      "obesity_pct": 26.48,
+      "median_income": 93827.0,
+      "total_sample": 6645
+    },
+    {
+      "province": "PE",
+      "province_name": "Prince Edward Island",
+      "year": 2018,
+      "diabetes_pct": 13.39,
+      "hypertension_pct": 30.52,
+      "obesity_pct": 31.15,
+      "median_income": 61144.5,
+      "total_sample": 10236
+    },
+    {
+      "province": "PE",
+      "province_name": "Prince Edward Island",
+      "year": 2020,
+      "diabetes_pct": 13.66,
+      "hypertension_pct": 30.66,
+      "obesity_pct": 31.33,
+      "median_income": 63520.25,
+      "total_sample": 10149
+    },
+    {
+      "province": "PE",
+      "province_name": "Prince Edward Island",
+      "year": 2022,
+      "diabetes_pct": 13.8,
+      "hypertension_pct": 30.98,
+      "obesity_pct": 30.98,
+      "median_income": 66435.25,
+      "total_sample": 7839
+    },
+    {
+      "province": "QC",
+      "province_name": "Quebec",
+      "year": 2018,
+      "diabetes_pct": 9.48,
+      "hypertension_pct": 25.42,
+      "obesity_pct": 24.47,
+      "median_income": 72532.75,
+      "total_sample": 9016
+    },
+    {
+      "province": "QC",
+      "province_name": "Quebec",
+      "year": 2020,
+      "diabetes_pct": 9.82,
+      "hypertension_pct": 25.89,
+      "obesity_pct": 24.92,
+      "median_income": 76219.5,
+      "total_sample": 6446
+    },
+    {
+      "province": "QC",
+      "province_name": "Quebec",
+      "year": 2022,
+      "diabetes_pct": 10.44,
+      "hypertension_pct": 26.2,
+      "obesity_pct": 25.34,
+      "median_income": 79707.5,
+      "total_sample": 9036
+    },
+    {
+      "province": "SK",
+      "province_name": "Saskatchewan",
+      "year": 2018,
+      "diabetes_pct": 10.27,
+      "hypertension_pct": 26.32,
+      "obesity_pct": 27.28,
+      "median_income": 77411.25,
+      "total_sample": 5127
+    },
+    {
+      "province": "SK",
+      "province_name": "Saskatchewan",
+      "year": 2020,
+      "diabetes_pct": 10.37,
+      "hypertension_pct": 26.41,
+      "obesity_pct": 27.39,
+      "median_income": 82701.5,
+      "total_sample": 8748
+    },
+    {
+      "province": "SK",
+      "province_name": "Saskatchewan",
+      "year": 2022,
+      "diabetes_pct": 10.88,
+      "hypertension_pct": 26.66,
+      "obesity_pct": 27.79,
+      "median_income": 85610.75,
+      "total_sample": 7601
+    }
+  ]
+}

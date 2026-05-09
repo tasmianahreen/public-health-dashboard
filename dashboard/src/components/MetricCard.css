@@ -1,0 +1,14 @@
+.mcard {
+  background: #13161e; border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 12px; padding: 1.1rem 1.25rem;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.mcard:hover { border-color: rgba(255,255,255,0.16); transform: translateY(-2px); }
+.mcard-highlight { border-color: rgba(79,156,249,0.3); }
+.mcard-label { font-size: 11px; color: #6b7280; text-transform: uppercase; letter-spacing: 0.06em; font-family: 'DM Mono', monospace; margin-bottom: 6px; }
+.mcard-value { font-size: 26px; font-weight: 500; color: #e8eaf0; font-family: 'DM Mono', monospace; }
+.mcard-footer { display: flex; align-items: center; gap: 6px; margin-top: 4px; }
+.mcard-delta { font-size: 11px; font-family: 'DM Mono', monospace; }
+.delta-up   { color: #ef4444; }
+.delta-down { color: #22c55e; }
+.mcard-note { font-size: 11px; color: #6b7280; }
